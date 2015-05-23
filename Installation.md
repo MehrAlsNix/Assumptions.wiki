@@ -1,5 +1,11 @@
 # Composer
 
+## cli
+
+```
+$ composer require --dev mehr-als-nix/assumptions:1.0.*
+```
+
 ## manual
 
 Add a dependency on `mehr-als-nix/assumptions` to your project's `composer.json` file.
